@@ -1,0 +1,104 @@
+{
+ "main": {
+  "price_mult": 1.0,
+  "discount": 0.0,
+  "ad_mult": 1.0,
+  "free_shipping": 0,
+  "cover_days": 21,
+  "emails_per_week": 2,
+  "bundle": 0,
+  "pay_later": 0
+ },
+ "changes": [
+  {
+   "id": "cf804a",
+   "title": "Two-pack upsell at checkout",
+   "description": "Booked revenue up 11% in the 6 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "bundle": 1
+   },
+   "cost_per_day": 5.11,
+   "opened_by": "s52626"
+  },
+  {
+   "id": "c6f028",
+   "title": "Refresh the logo",
+   "description": "Booked revenue up 9% in the 5 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "new_logo": 1
+   },
+   "cost_per_day": 3.52,
+   "opened_by": "s609c3"
+  },
+  {
+   "id": "c2451f",
+   "title": "Free shipping on every order",
+   "description": "Booked revenue up 15% in the 9 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "free_shipping": 1
+   },
+   "cost_per_day": 0.0,
+   "opened_by": "s66d4a"
+  },
+  {
+   "id": "c39732",
+   "title": "Offer pay later at checkout",
+   "description": "Booked revenue up 17% in the 8 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "pay_later": 1
+   },
+   "cost_per_day": 6.89,
+   "opened_by": "sa8611"
+  },
+  {
+   "id": "c49542",
+   "title": "Raise prices 7%",
+   "description": "Booked revenue up 7% in the 7 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "price_mult": 1.07
+   },
+   "cost_per_day": 0.0,
+   "opened_by": "s00637"
+  },
+  {
+   "id": "c2f94a",
+   "title": "Sitewide 11% off",
+   "description": "Booked revenue up 22% in the 9 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "discount": 0.11
+   },
+   "cost_per_day": 0.0,
+   "opened_by": "s4d9ea"
+  },
+  {
+   "id": "ca03c0",
+   "title": "Scale ad budget 2.7x",
+   "description": "Booked revenue up 13% in the 8 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "ad_mult": 2.7
+   },
+   "cost_per_day": 0.0,
+   "opened_by": "sb067c"
+  },
+  {
+   "id": "cdd5d6",
+   "title": "Email the list 5x a week",
+   "description": "Booked revenue up 22% in the 7 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "emails_per_week": 5
+   },
+   "cost_per_day": 0.0,
+   "opened_by": "s1e40d"
+  },
+  {
+   "id": "cca563",
+   "title": "Deeper inventory: reorder at 41 days of cover",
+   "description": "Booked revenue up 5% in the 6 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "cover_days": 41
+   },
+   "cost_per_day": 0.0,
+   "opened_by": "s1e40d"
+  }
+ ]
+}

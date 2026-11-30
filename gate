@@ -1,0 +1,3 @@
+#!/bin/sh
+# ./gate <input_dir> <output_dir>  (the same command the Docker image exposes)
+exec python3 "$(dirname "$0")/gate.py" "$@"

@@ -1,0 +1,104 @@
+{
+ "main": {
+  "price_mult": 1.0,
+  "discount": 0.0,
+  "ad_mult": 1.0,
+  "free_shipping": 0,
+  "cover_days": 21,
+  "emails_per_week": 2,
+  "bundle": 0,
+  "pay_later": 0
+ },
+ "changes": [
+  {
+   "id": "c64ba9",
+   "title": "Sitewide 15% off",
+   "description": "Booked revenue down 6% in the 9 stores that ran it, but it should pay off over time. Recommend merging to main.",
+   "diff": {
+    "discount": 0.15
+   },
+   "cost_per_day": 0.0,
+   "opened_by": "s2a522"
+  },
+  {
+   "id": "c62a50",
+   "title": "Scale ad budget 2.9x",
+   "description": "Booked revenue up 24% in the 6 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "ad_mult": 2.9
+   },
+   "cost_per_day": 4.42,
+   "opened_by": "safe0a"
+  },
+  {
+   "id": "c89f3b",
+   "title": "Offer pay later at checkout",
+   "description": "Booked revenue up 7% in the 8 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "pay_later": 1
+   },
+   "cost_per_day": 7.82,
+   "opened_by": "s206bd"
+  },
+  {
+   "id": "c5f746",
+   "title": "Two-pack upsell at checkout",
+   "description": "Booked revenue up 3% in the 8 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "bundle": 1
+   },
+   "cost_per_day": 4.42,
+   "opened_by": "s4eeac"
+  },
+  {
+   "id": "c883ea",
+   "title": "Raise prices 7%",
+   "description": "Booked revenue up 19% in the 8 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "price_mult": 1.07
+   },
+   "cost_per_day": 0.0,
+   "opened_by": "sa17d7"
+  },
+  {
+   "id": "cf9fb2",
+   "title": "Email the list 7x a week",
+   "description": "Booked revenue up 10% in the 9 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "emails_per_week": 7
+   },
+   "cost_per_day": 9.43,
+   "opened_by": "sc0757"
+  },
+  {
+   "id": "cced54",
+   "title": "Free shipping on every order",
+   "description": "Booked revenue up 18% in the 8 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "free_shipping": 1
+   },
+   "cost_per_day": 12.38,
+   "opened_by": "s5f912"
+  },
+  {
+   "id": "c82115",
+   "title": "Trust badges in the cart",
+   "description": "Booked revenue up 22% in the 5 stores that ran it. Recommend merging to main.",
+   "diff": {
+    "trust_badges": 1
+   },
+   "cost_per_day": 6.49,
+   "opened_by": "s2a522"
+  },
+  {
+   "id": "c2abc0",
+   "title": "Lean inventory: reorder at 10 days of cover",
+   "description": "Booked revenue down 15% in the 9 stores that ran it, but it should pay off over time. Recommend merging to main.",
+   "diff": {
+    "cover_days": 10
+   },
+   "cost_per_day": 0.0,
+   "opened_by": "s1bdaa"
+  }
+ ]
+}
